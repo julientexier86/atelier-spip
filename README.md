@@ -1,6 +1,8 @@
 # Atelier SPIP · Collège Jean Jaurès de Gençay
 
-Préparez vos articles pour le site du collège avec six modèles, un aperçu sur ordinateur et mobile et une galerie de 236 illustrations.
+Préparez vos articles pour le site du collège avec six modèles, un aperçu sur ordinateur et mobile et une galerie de 254 illustrations.
+
+Le filtre « Sécurité et prévention (18) » regroupe « Exercices et alertes » et « Risques et secours ». Recherchez « PPMS », « incendie » ou « tempête ». Pour annoncer une simulation, précisez « Exercice » dans le titre de l’article. [Voir les 18 visuels](Apercu-18-securite.jpg) · [Télécharger les JPG](18-illustrations-securite.zip).
 
 Choisissez « Calendrier (36) » pour parcourir les trois séries de douze images « Saisons », « Jours fériés et ponts » et « Fêtes ». Essayez les recherches « été », « 8 mai », « 15 août » ou « vœux ». Un pont est distinct d’un jour férié. Vérifiez le calendrier du collège avant d’annoncer une fermeture. Consultez la planche Apercu-36-calendrier.jpg ou extrayez les JPG de 1 280 × 720 pixels classés par série dans 36-illustrations-calendrier.zip.
 
@@ -13,7 +15,7 @@ Dans la galerie, sélectionnez « CHAM, sports et pochettes (18) » pour voir le
 [Télécharger le dépôt complet au format ZIP](https://github.com/julientexier86/atelier-spip/archive/refs/heads/main.zip). Décompressez l’archive et conservez le dossier `galerie` à côté des deux pages HTML.
 
 - Ouvrez `index.html` pour utiliser immédiatement l’Atelier.
-- Ouvrez `autonome.html` puis cliquez sur « Télécharger l’Atelier SPIP » pour réunir l’application et ses 236 illustrations en un seul fichier HTML hors connexion.
+- Ouvrez `autonome.html` puis cliquez sur « Télécharger l’Atelier SPIP » pour réunir l’application et ses 254 illustrations en un seul fichier HTML hors connexion.
 
 ## Utilisation
 
