@@ -1,6 +1,8 @@
 # Atelier SPIP · Collège Jean Jaurès de Gençay
 
-Préparez vos articles pour le site du collège avec six modèles, un aperçu sur ordinateur et mobile et une galerie de 254 illustrations.
+Préparez vos articles pour le site du collège avec six modèles, un aperçu sur ordinateur et mobile et une galerie de 264 illustrations.
+
+Pour annoncer la visite virtuelle, choisissez « Visite 3D du collège (10) » ou recherchez « 3D ». La première illustration reprend la façade de Jean Jaurès. [Voir la façade](Visite-3D-Jean-Jaures.jpg) · [Aperçu des dix visuels](Apercu-visite-3D.jpg) · [Télécharger les JPG](10-illustrations-visite-3D.zip).
 
 Le filtre « Sécurité et prévention (18) » regroupe « Exercices et alertes » et « Risques et secours ». Recherchez « PPMS », « incendie » ou « tempête ». Pour annoncer une simulation, précisez « Exercice » dans le titre de l’article. [Voir les 18 visuels](Apercu-18-securite.jpg) · [Télécharger les JPG](18-illustrations-securite.zip).
 
@@ -15,7 +17,7 @@ Dans la galerie, sélectionnez « CHAM, sports et pochettes (18) » pour voir le
 [Télécharger le dépôt complet au format ZIP](https://github.com/julientexier86/atelier-spip/archive/refs/heads/main.zip). Décompressez l’archive et conservez le dossier `galerie` à côté des deux pages HTML.
 
 - Ouvrez `index.html` pour utiliser immédiatement l’Atelier.
-- Ouvrez `autonome.html` puis cliquez sur « Télécharger l’Atelier SPIP » pour réunir l’application et ses 254 illustrations en un seul fichier HTML hors connexion.
+- Ouvrez `autonome.html` puis cliquez sur « Télécharger l’Atelier SPIP » pour réunir l’application et ses 264 illustrations en un seul fichier HTML hors connexion.
 
 ## Utilisation
 
